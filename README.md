@@ -6,10 +6,12 @@ Ask Cline to read a webpage and return a quote and its source link in your VS Co
 
 **[$5 in free credits · No credit card required → Sign up](https://app.scrapeless.com/passport/register?utm_source=github&utm_medium=referral&utm_campaign=scrapeless-cline&utm_content=repository-readme)**
 
-[![Get started](assets/start-free.png)](https://app.scrapeless.com/passport/register?utm_source=github&utm_medium=referral&utm_campaign=scrapeless-cline&utm_content=repository-readme)
-[![Blog](assets/blog.png)](https://www.scrapeless.com/en/blog?utm_source=github&utm_medium=referral&utm_campaign=scrapeless-cline&utm_content=repository-readme)
-[![X](assets/x.png)](https://x.com/Scrapelessteam?utm_source=github&utm_medium=referral&utm_campaign=scrapeless-cline&utm_content=repository-readme)
-[![LinkedIn](assets/linkedin.png)](https://www.linkedin.com/company/scrapeless/?utm_source=github&utm_medium=referral&utm_campaign=scrapeless-cline&utm_content=repository-readme)
+<p align="center">
+  <a href="https://app.scrapeless.com/passport/register?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=scrapeless-cline&amp;utm_content=repository-readme"><img src="assets/start-free.png" alt="Get started" width="161" height="28" /></a>
+  <a href="https://www.scrapeless.com/en/blog?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=scrapeless-cline&amp;utm_content=repository-readme"><img src="assets/blog.png" alt="Blog" width="168" height="28" /></a>
+  <a href="https://x.com/Scrapelessteam?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=scrapeless-cline&amp;utm_content=repository-readme"><img src="assets/x.png" alt="X" width="140" height="28" /></a>
+  <a href="https://www.linkedin.com/company/scrapeless/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=scrapeless-cline&amp;utm_content=repository-readme"><img src="assets/linkedin.png" alt="LinkedIn" width="190" height="28" /></a>
+</p>
 
 ## Connect Scrapeless to Cline
 
