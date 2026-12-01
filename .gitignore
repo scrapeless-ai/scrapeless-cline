@@ -1,0 +1,5 @@
+.env
+.env.*
+!.env.example
+cline_mcp_settings.json
+.DS_Store
