@@ -18,7 +18,20 @@ Ask Cline to read a webpage and return a quote and its source link in your VS Co
 1. Install and open the Cline extension in VS Code. Sign in to Cline or configure a model that supports tool calls. Send a short message to check that the model responds. [Cline extension](https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev)
 2. Install a supported Node.js LTS release. Run `node --version` and `npx --version` in the VS Code terminal and check that both print a version number.
 3. In the Scrapeless dashboard, open **Settings → API Key Management** and copy your API key. The first example requires access to Web Unlocker. [Open the dashboard](https://app.scrapeless.com/?utm_source=github&utm_medium=referral&utm_campaign=scrapeless-cline&utm_content=repository-readme)
-4. Next to the Cline chat input, select **Show MCP Servers → Go to MCP server settings**. Under **Customize → MCP → Installed**, select **Edit Configuration** to open `cline_mcp_settings.json`.
+
+### Add the server with a prompt
+
+Switch to **Act** in the Cline panel in VS Code and send this prompt.
+
+```text
+In the cline_mcp_settings.json file that Cline currently uses, add a server named scrapeless under mcpServers, set it to run npx -y scrapeless-mcp-server@latest with env.SCRAPELESS_API_KEY set to the placeholder YOUR_SCRAPELESS_API_KEY, preserve existing settings and keys, skip the edit if the server already exists, and tell me where to enter my key.
+```
+
+If Cline asks to edit the file, review the change and approve it. Replace the placeholder with your Scrapeless API key in the local file and save it. Keep the key out of chat. Under **Installed → scrapeless → Tools**, look for `scrape_markdown`, then try the webpage example below.
+
+### Add the server manually
+
+Next to the Cline chat input, select **Show MCP Servers → Go to MCP server settings**. Under **Customize → MCP → Installed**, select **Edit Configuration** to open `cline_mcp_settings.json`.
 
 For a new configuration, copy the JSON below and replace `YOUR_SCRAPELESS_API_KEY` with your key. If you already use other MCP servers, add just the `scrapeless` entry to your existing `mcpServers` object. [Open the configuration example](examples/cline_mcp_settings.example.json)
 
