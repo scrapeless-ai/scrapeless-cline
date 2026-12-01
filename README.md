@@ -68,6 +68,10 @@ When the call finishes, expand **Response** on the `scrape_markdown` tool card. 
 
 [Try all four prompts in Cline](examples/prompts.md)
 
+## Worked example: compare Raspberry Pi 5 prices
+
+Follow a Cline conversation from Google Search to a source-linked table of 8 GB board prices. The example includes the prompts, tool screenshots, and handling for pages that returned no usable content. [Open the price comparison](examples/raspberry-pi-price-comparison/README.md)
+
 ## Troubleshooting
 
 - **No tools appear under Installed.** Check the JSON syntax and run `npx --version` in the terminal. If Cline cannot find npx, set `command` to the absolute path of your npx executable, save the configuration, and select **Restart Server**.
