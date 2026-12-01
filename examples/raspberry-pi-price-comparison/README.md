@@ -4,9 +4,9 @@ Compare the 8 GB standalone board across stores. The December 1, 2026 run found 
 
 ## Find the offers
 
-[Connect Scrapeless to Cline in VS Code](../../README.md), open a new task, and switch to **Act**. The original search prompt was:
+[Connect Scrapeless to Cline in VS Code](../../README.md), open a new task, and switch to **Act**. Use this search prompt:
 
-> Use only the Scrapeless MCP tools. Run google_search for Raspberry Pi 5 8GB board only at US retailers (Adafruit, SparkFun, PiShop.us, or other US shops). Print the candidate product URLs first. Then call scrape_markdown on three distinct store product pages from those results. Return a compact English table: store, model, RAM, displayed item price and currency, a short exact product-page quote, and source URL. Check the selected variant and distinguish the board from kits. If a page is unreadable, unpriced or a different variant, label it separately. Do not use search snippet prices or invent currency. No file changes.
+> Use only the Scrapeless MCP tools. Run google_search for Raspberry Pi 5 8GB board only at US retailers (Adafruit, SparkFun, PiShop.us, or other US shops). Print the candidate product URLs first. Then call scrape_markdown on three distinct store product pages from those results. Return a compact table: store, model, RAM, displayed item price and currency, a short exact product-page quote, and source URL. Check the selected variant and distinguish the board from kits. If a page is unreadable, unpriced or a different variant, label it separately. Do not use search snippet prices or invent currency. No file changes.
 
 ![Cline calling Scrapeless Google Search](search.png)
 
@@ -46,6 +46,6 @@ These are observed listing prices. The figures and the set of readable pages can
 
 ## Fresh run entirely inside Cline
 
-On December 1 we opened a new Cline task and sent the four-URL crawl prompt (the version above is translated for this guide). Cline started all four jobs itself, set the page limit to one per URL, and queried each ID with a 30-second timeout. All four jobs returned one page each. The three earlier prices matched. Electronix Express also returned a product this time: “Raspberry Pi 5 8GB”, USD 199.95, confirmed by the amount and currency in the product metadata. [Electronix Express product page](https://www.elexp.com/products/raspberry-pi-5-8gb)
+On December 1 we opened a new Cline task and repeated the crawl with the four URLs above. Cline started all four jobs itself, set the page limit to one per URL, and queried each ID with a 30-second timeout. All four jobs returned one page each. The three earlier prices matched. Electronix Express also returned a product this time: “Raspberry Pi 5 8GB”, USD 199.95, confirmed by the amount and currency in the product metadata. [Electronix Express product page](https://www.elexp.com/products/raspberry-pi-5-8gb)
 
-![English summary of the four offers from the new Cline task](retest.png)
+![Summary of the four offers from the new Cline task](retest.png)

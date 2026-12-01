@@ -5,7 +5,7 @@ Start a new task in the Cline panel in VS Code and switch to **Act**. You can ru
 ## Read a webpage
 
 ```text
-Use Scrapeless scrape_markdown to read https://example.com/. Quote the opening sentence and give the URL behind “Learn more.” Reply in English.
+Use Scrapeless scrape_markdown to read https://example.com/. Quote the opening sentence and give the URL behind “Learn more.”
 ```
 
 Check the opening sentence and the link destination, `https://iana.org/help/example-domains`, against the tool response. If the request times out, try it once more.

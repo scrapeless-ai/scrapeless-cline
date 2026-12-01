@@ -58,7 +58,7 @@ Save the file, return to **Installed**, and expand **scrapeless → Tools**. Loo
 Select **Done → New Task**, switch to **Act**, and paste the prompt below. If Cline asks for approval, check the tool name and target URL before approving the call.
 
 ```text
-Use Scrapeless scrape_markdown to read https://example.com/. Quote the opening sentence and give the URL behind “Learn more.” Reply in English.
+Use Scrapeless scrape_markdown to read https://example.com/. Quote the opening sentence and give the URL behind “Learn more.”
 ```
 
 When the call finishes, expand **Response** on the `scrape_markdown` tool card. Compare these two items with Cline's answer.
@@ -68,7 +68,7 @@ When the call finishes, expand **Response** on the `scrape_markdown` tool card. 
 | Opening sentence | This domain is for use in documentation examples without needing permission. |
 | Destination of “Learn more” | `https://iana.org/help/example-domains` |
 
-![Cline showing the English prompt, scrape_markdown arguments, quoted sentence, and destination URL](assets/cline-scrape-markdown-result.en.png)
+![Cline showing the prompt, scrape_markdown arguments, quoted sentence, and destination URL](assets/cline-scrape-markdown-result.en.png)
 
 ## More ways to use Scrapeless
 
