@@ -16,7 +16,7 @@ Ask Cline to read a webpage and return a quote and its source link in your VS Co
 ## Connect Scrapeless to Cline
 
 1. Install and open the Cline extension in VS Code. Sign in to Cline or configure a model that supports tool calls. Send a short message to check that the model responds. [Cline extension](https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev)
-2. Install a supported Node.js LTS release. Run `node --version` and `npx --version` in the VS Code terminal and check that both print a version number.
+2. Install the latest Node.js LTS release. Run `node --version` and `npx --version` in the VS Code terminal and check that both print a version number.
 3. In the Scrapeless dashboard, open **Settings → API Key Management** and copy your API key. The first example requires access to Web Unlocker. [Open the dashboard](https://app.scrapeless.com/?utm_source=github&utm_medium=referral&utm_campaign=scrapeless-cline&utm_content=repository-readme)
 
 ### Add the server with a prompt

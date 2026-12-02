@@ -1,6 +1,6 @@
 # Compare Raspberry Pi 5 prices inside Cline
 
-Compare the 8 GB standalone board across stores. The December 1, 2026 run found three page-listed prices, from USD 175 to USD 200. The quotes exclude optional accessories, shipping, and taxes.
+Compare the 8 GB standalone board across stores. The sample run found three page-listed prices, from USD 175 to USD 200. The quotes exclude optional accessories, shipping, and taxes.
 
 ## Find the offers
 
@@ -46,6 +46,6 @@ These are observed listing prices. The figures and the set of readable pages can
 
 ## Fresh run entirely inside Cline
 
-On December 1 we opened a new Cline task and repeated the crawl with the four URLs above. Cline started all four jobs itself, set the page limit to one per URL, and queried each ID with a 30-second timeout. All four jobs returned one page each. The three earlier prices matched. Electronix Express also returned a product this time: “Raspberry Pi 5 8GB”, USD 199.95, confirmed by the amount and currency in the product metadata. [Electronix Express product page](https://www.elexp.com/products/raspberry-pi-5-8gb)
+For the retest, we opened a new Cline task and repeated the crawl with the four URLs above. Cline started all four jobs itself, set the page limit to one per URL, and queried each ID with a 30-second timeout. All four jobs returned one page each. The three earlier prices matched. Electronix Express also returned a product this time: “Raspberry Pi 5 8GB”, USD 199.95, confirmed by the amount and currency in the product metadata. [Electronix Express product page](https://www.elexp.com/products/raspberry-pi-5-8gb)
 
 ![Summary of the four offers from the new Cline task](retest.png)
